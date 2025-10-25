@@ -1,0 +1,12 @@
+# Ignorar entornos virtuales
+venv/
+# Ignorar carpetas de caché de Python
+__pycache__/
+# Ignorar reportes generados
+reports/
+# Ignorar archivos temporales
+*.pyc
+# Ignorar directorios de Pytest
+.pytest_cache/
+# Ignorar archivos específicos (si 'pytest' es un archivo generado)
+pytest
